@@ -1,0 +1,15 @@
+{
+    "name": "02-Redis setup guide",
+    "version": "1.0.0",
+    "description": "A guide to setting up Redis for development and production environments.",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "dev" : "node src/index.js"
+    },
+    "dependencies": {
+        "express": "^4.18.3",
+        "ioredis": "^5.4.1",
+        "mongoose": "^8.2.1"
+    }
+}
